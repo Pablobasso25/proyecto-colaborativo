@@ -11,3 +11,11 @@ body{
 main{
     flex-grow: 1;
 }
+
+.formulario {
+  max-width: 560px;
+}
+
+.form-control:focus {
+  border-color: var(--color-principal);
+}
