@@ -2,12 +2,44 @@
   --color-principal: #7c5cff;
 }
 
-body{
-    display: flex;
-    flex-direction: column;
-    height: 100vh;
+body {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
 }
 
-main{
-    flex-grow: 1;
+main {
+  flex-grow: 1;
+}
+
+.formulario {
+  max-width: 560px;
+}
+
+.form-control:focus {
+  border-color: var(--color-principal);
+}
+
+.hero {
+  background: radial-gradient(
+    circle at top,
+    rgba(124, 92, 255, 0.25),
+    transparent 60%
+  );
+}
+
+.texto-hero {
+  color: var(--color-principal);
+}
+
+.btn-hero {
+  background-color: var(--color-principal);
+  border-color: var(--color-principal);
+  color: #ffff;
+}
+
+.btn-hero:hover {
+  background-color: var(--color-principal);
+  color: #ffff;
+  filter: brightness(1.2);
 }
