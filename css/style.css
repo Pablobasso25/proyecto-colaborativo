@@ -20,12 +20,3 @@ main{
   border-color: var(--color-principal);
 }
 
-@media(width <=475px){
-  .card-speakers{
-    display: flex;
-    flex-direction: column;
-    margin-left: 50px;
-    width:30vh;
-    flex-wrap: wrap;
-  }
-}
